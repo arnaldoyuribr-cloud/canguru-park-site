@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Canguru Park | Parque de trampolins em Nova Mutum</title>
+<meta name="description" content="Canguru Park: park de trampolim em Nova Mutum/MT. Camas elásticas, desafio ninja, piscina de espuma, festas de aniversário e excursões. Terça a domingo, das 16h às 22h.">
+<meta name="theme-color" content="#0f0f11">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Canguru Park | Parque de trampolins em Nova Mutum">
+<meta property="og:description" content="Camas elásticas, desafio ninja, piscina de espuma, festas de aniversário e excursões. Terça a domingo, das 16h às 22h.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/hero-1100.webp" imagesrcset="assets/hero-640.webp 640w, assets/hero-1100.webp 1100w" imagesizes="(max-width:600px) 92vw, 50vw">
+<link rel="icon" href="assets/canguru.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:ital,wght@0,300;0,400;0,600;0,800;1,300&display=swap" rel="stylesheet">
+<style>
+/* VOICE: festa neon com acabamento de marca premium — muito ar, tipografia grande, movimento suave.
+   IDEA: o galpão à noite — escuro, luz negra, e tudo "quica" como num trampolim.
+   PICTURE: o canguru pulando no carregamento; fotos reais em colagem flutuante e lista com foto que troca.
+   COLOUR+TYPE: preto quente, brilhos verde/rosa/laranja do logo; Anton + Montserrat leve.
+   LAYOUT: loader → hero colagem → faixa corrida → manifesto → atrações → festas → espaços → regras → galeria → mapa. */
+:root{color-scheme:dark;--bk:#0f0f11;--bk2:#17171b;--ln:#2a2a31;--ink:#f4f4f6;--mut:#a9a9b6;--gr:#19f05c;--pk:#ff4fd8;--or:#ff9447;--cy:#2ea8e0;--wa:#1faa52;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:clip}
+body{margin:0;background:var(--bk);color:var(--ink);font:300 17px/1.65 Montserrat,system-ui,sans-serif;overflow-x:clip}
+body.loading{overflow:hidden}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1;text-wrap:balance;margin:0;text-transform:uppercase}
+h2{font-size:clamp(42px,6vw,84px)}h3{font-size:26px}
+img{display:block;max-width:100%}[hidden]{display:none!important}a{color:inherit}
+.band{padding:clamp(72px,10vw,150px) max(5vw,18px);position:relative}.wrap{max-width:1240px;margin:0 auto;position:relative}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font:600 15px Montserrat,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .3s var(--ease),box-shadow .3s}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s var(--ease)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px -10px currentColor}.btn:hover::after{transform:translateX(120%)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--pk);outline-offset:4px}
+.wa{background:var(--gr);color:#0f0f11}.line{border-color:#55555f;color:var(--ink)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mut);max-width:56ch}
+.g{color:var(--gr)}.p{color:var(--pk)}.o{color:var(--or)}
+[data-r]{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
+[data-r].in{opacity:1;transform:none}
+.clip{clip-path:inset(100% 0 0 0 round 28px);transition:clip-path 1.3s var(--ease);transition-delay:var(--d,0s)}
+.clip.in{clip-path:inset(0 0 0 0 round 28px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}[data-r],.clip,.ln>span{opacity:1;transform:none;clip-path:none;filter:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="loading">
+
+<style>
+#loader{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 45%,#1c1c22,var(--bk) 60%);display:grid;place-items:center;clip-path:circle(150% at 50% 45%);transition:clip-path .9s cubic-bezier(.7,0,.3,1),visibility .9s}
+#loader.done{clip-path:circle(0% at 50% 45%);visibility:hidden}
+.lw{display:grid;justify-items:center}
+.llogo{position:relative;width:clamp(210px,24vw,300px);aspect-ratio:865/607;animation:lglow 1.6s ease-in-out 1.5s infinite}
+.llogo>img{position:absolute;opacity:0}
+.lc{left:3.1%;top:.2%;width:61.4%;animation:ldrop .95s cubic-bezier(.3,.7,.3,1) .15s forwards}
+.lg{left:.5%;top:52.4%;width:77.1%;animation:lrise .95s cubic-bezier(.3,.7,.3,1) .5s forwards}
+.lp{left:65.8%;top:38.6%;width:34.1%;animation:lslide .8s cubic-bezier(.3,.7,.3,1) .9s forwards}
+@keyframes ldrop{0%{opacity:0;transform:translateY(-140%) scaleY(1.15)}45%{opacity:1;transform:translateY(0) scale(1.14,.82)}65%{transform:translateY(-14%) scale(.96,1.05)}82%{transform:translateY(0) scale(1.04,.96)}100%{opacity:1;transform:none}}
+@keyframes lrise{0%{opacity:0;transform:translateY(120%) scaleY(1.15)}45%{opacity:1;transform:translateY(0) scale(1.14,.84)}65%{transform:translateY(-12%) scale(.97,1.04)}82%{transform:translateY(0) scale(1.03,.97)}100%{opacity:1;transform:none}}
+@keyframes lslide{0%{opacity:0;transform:translateX(80%) rotate(12deg)}60%{opacity:1;transform:translateX(-8%) rotate(-4deg)}100%{opacity:1;transform:none}}
+@keyframes lglow{0%,100%{filter:drop-shadow(0 0 0 rgba(25,240,92,0))}50%{filter:drop-shadow(0 0 18px rgba(255,79,216,.55))}}
+.lroo{position:absolute;left:30%;top:-46%;width:34%;opacity:0;animation:lin .4s ease-out 1.25s forwards}
+.lroo img{width:100%;animation:hop .75s cubic-bezier(.33,0,.4,1) 1.25s infinite;transform-origin:50% 100%}
+@keyframes lin{to{opacity:1}}
+@keyframes hop{0%,100%{transform:translateY(0) scale(1.08,.9)}15%{transform:translateY(-4%) scale(.95,1.06)}50%{transform:translateY(-55%) rotate(-6deg) scale(1)}85%{transform:translateY(-3%) scale(.98,1.03)}}
+.lsh{width:72%;height:14px;margin-top:10px;border-radius:50%;background:radial-gradient(rgba(25,240,92,.45),transparent 70%);opacity:0;animation:lin .6s 1s forwards}
+.lbar{width:180px;height:3px;border-radius:3px;background:var(--ln);overflow:hidden;margin-top:26px}
+.lbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gr),var(--pk),var(--or));transition:width .4s}
+.ltx{font:400 17px Anton,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);margin-top:10px;min-height:1.4em}
+@media (prefers-reduced-motion:reduce){.llogo>img,.lroo,.lsh{opacity:1}}
+</style>
+<div id="loader" role="status" aria-label="Carregando o site">
+  <div class="lw">
+    <div class="llogo">
+      <div class="lroo"><img src="assets/canguru.png" alt=""></div>
+      <img class="lc" src="assets/l-can.png" alt="">
+      <img class="lg" src="assets/l-guru.png" alt="">
+      <img class="lp" src="assets/l-park.png" alt="Canguru Park">
+    </div>
+    <div class="lsh"></div>
+    <div class="lbar"><i id="lb"></i></div>
+    <div class="ltx" id="ltx">Esticando as camas elásticas…</div>
+  </div>
+</div>
+
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,border-color .4s,transform .4s var(--ease);border-bottom:1px solid transparent}
+.top.s{background:rgba(15,15,17,.78);backdrop-filter:blur(14px);border-color:var(--ln)}
+.top.hide{transform:translateY(-100%)}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,18px);max-width:1340px;margin:0 auto}
+.top img{height:46px;width:auto}
+.nav{display:flex;gap:30px;align-items:center}
+.nav a:not(.btn){text-decoration:none;font-weight:400;font-size:15px;position:relative}
+.nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--gr);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.nav a:not(.btn):hover::after{transform:scaleX(1);transform-origin:left}
+.nav .btn{min-height:44px;padding:0 20px;font-size:14px}
+.burg{display:none;width:46px;height:46px;border-radius:50%;border:1px solid #55555f;background:transparent;cursor:pointer;position:relative}
+.burg i{position:absolute;left:13px;right:13px;height:2px;background:var(--ink);transition:transform .4s var(--ease),opacity .3s}
+.burg i:nth-child(1){top:17px}.burg i:nth-child(2){top:23px}.burg i:nth-child(3){top:29px}
+.mopen .burg i:nth-child(1){transform:translateY(6px) rotate(45deg)}.mopen .burg i:nth-child(2){opacity:0}.mopen .burg i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--bk);display:flex;flex-direction:column;justify-content:center;gap:6px;padding:90px 28px 40px;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.mnav a{font:400 44px/1.15 Anton,sans-serif;text-transform:uppercase;text-decoration:none;transform:translateY(20px);opacity:0;transition:transform .6s var(--ease),opacity .6s;transition-delay:calc(var(--i)*60ms)}
+.mnav a:nth-child(4n+1){color:var(--gr)}.mnav a:nth-child(4n+2){color:var(--pk)}.mnav a:nth-child(4n+3){color:var(--or)}
+.mopen .mnav{opacity:1;visibility:visible}.mopen .float{opacity:0;pointer-events:none}.mopen .mnav a{transform:none;opacity:1}
+@media(max-width:880px){.nav a:not(.btn){display:none}.burg{display:block}}
+@media(min-width:881px){.mnav{display:none}}
+</style>
+<div class="prog" id="prog" aria-hidden="true"><i id="pbar"></i><img src="assets/canguru.png" alt="" id="proo"></div>
+<header class="top" id="top"><div class="in">
+  <a href="#inicio" aria-label="Canguru Park, início"><img src="assets/logo.png" alt="Canguru Park" width="66" height="46"></a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#atracoes">Atrações</a><a href="#festas">Festas</a><a href="#espacos">Espaços</a><a href="#reservar">Como reservar</a><a href="#duvidas">Dúvidas</a><a href="#onde">Como chegar</a>
+    <a class="btn wa" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Canguru%20Park." target="_blank" rel="noopener">WhatsApp</a>
+    <button class="burg" id="burg" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
+  </nav>
+</div></header>
+<nav class="mnav" id="mnav" aria-label="Menu">
+  <a href="#atracoes" style="--i:1">Atrações</a><a href="#festas" style="--i:2">Festas</a><a href="#espacos" style="--i:3">Espaços</a><a href="#reservar" style="--i:4">Como reservar</a><a href="#duvidas" style="--i:5">Dúvidas</a><a href="#onde" style="--i:6">Como chegar</a>
+</nav>
+
+<style>
+.glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(60px,-40px) scale(1.15)}}
+.hero{min-height:100svh;display:grid;align-items:center;padding-top:120px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,5vw,80px);align-items:center;width:100%}
+.hero h1{font-size:clamp(56px,9.4vw,138px);line-height:1}
+.ln{display:block}
+.ln>span{display:inline-block;opacity:0;transform:translateY(.45em) scale(.96);filter:blur(10px);transition:opacity 1s var(--ease),transform 1.1s var(--ease),filter 1s var(--ease);transition-delay:var(--d)}
+body.ready .ln>span{opacity:1;transform:none;filter:none}
+.hero .lead{margin:28px 0 34px}
+.acts{display:flex;gap:14px;flex-wrap:wrap}
+.facts{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:36px;font-size:15px;color:var(--mut)}
+.facts b{color:var(--ink);font-weight:600}
+.col{position:relative;aspect-ratio:1/1.12;width:100%;max-height:720px}
+.ph{position:absolute;border-radius:28px;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.8)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.a{inset:0 22% 14% 0;outline:2px solid var(--gr);outline-offset:-2px}
+.ph.b{width:44%;aspect-ratio:3/4;right:0;top:10%;outline:2px solid var(--pk);outline-offset:-2px}
+.ph.c{width:40%;aspect-ratio:1/1;right:8%;bottom:0;outline:2px solid var(--or);outline-offset:-2px}
+.fl{animation:float 7s ease-in-out infinite}.fl.b2{animation-delay:-2.3s;animation-duration:8s}.fl.c2{animation-delay:-4.6s;animation-duration:9s}
+@keyframes float{50%{translate:0 -16px}}
+.badge{position:absolute;left:-14px;bottom:20%;z-index:3;display:flex;align-items:center;gap:10px;background:rgba(15,15,17,.8);backdrop-filter:blur(10px);border:1px solid var(--ln);border-radius:999px;padding:8px 18px 8px 8px;font-weight:600;font-size:14px}
+.badge img{width:40px;height:40px;animation:hop2 1.6s cubic-bezier(.33,0,.4,1) infinite}
+@keyframes hop2{0%,60%,100%{transform:none}30%{transform:translateY(-12px) rotate(-6deg)}}
+.scrollhint{position:absolute;left:50%;bottom:26px;translate:-50% 0;width:26px;height:42px;border:1px solid #55555f;border-radius:20px}
+.scrollhint::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--gr);animation:wheel 1.8s infinite}
+@keyframes wheel{to{transform:translateY(14px);opacity:0}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.col{max-height:none;aspect-ratio:1/1}.badge{left:6px}.scrollhint{display:none}}
+</style>
+<section class="hero band" id="inicio">
+  <div class="glow" style="width:520px;height:520px;background:var(--gr);left:-180px;top:-120px"></div>
+  <div class="glow" style="width:480px;height:480px;background:var(--pk);right:-160px;bottom:-140px;animation-delay:-6s"></div>
+  <span class="fc" style="width:46px;height:46px;background:var(--or);left:6%;bottom:12%;--r:18deg"></span><span class="fc" style="width:30px;height:30px;background:var(--pk);left:44%;top:16%;--r:-12deg;animation-delay:-4s"></span><span class="fc" style="width:38px;height:38px;background:var(--gr);right:4%;top:22%;--r:30deg;animation-delay:-8s"></span><span class="fc" style="width:24px;height:24px;background:var(--cy);left:40%;bottom:8%;--r:5deg;animation-delay:-2s"></span>
+  <div class="wrap">
+    <div>
+      <h1>
+        <span class="ln"><span class="g" style="--d:.05s">Sua diversão</span></span>
+        <span class="ln"><span class="p" style="--d:.18s">começa</span></span>
+        <span class="ln"><span class="o" style="--d:.31s">aqui!</span></span>
+      </h1>
+      <p class="lead" data-r style="--d:.5s">O parque de trampolins de Nova Mutum. Camas elásticas conectadas, desafio ninja, piscina de espuma e muito mais, em um galpão climatizado, com som e luz neon, para crianças e adultos.</p>
+      <div class="acts" data-r style="--d:.65s">
+        <a class="btn wa" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Quero%20fazer%20uma%20festa%20no%20Canguru%20Park." target="_blank" rel="noopener">Quero fazer minha festa</a>
+        <a class="btn line" href="#atracoes">Conhecer as atrações</a>
+      </div>
+      
+      <div class="facts" data-r style="--d:.8s"><span><b>Terça a domingo</b>, das 16h às 22h</span><span><b>Av. Brasil</b>, ao lado da Oxgym</span></div>
+      <p class="tip" data-r style="--d:.9s"><i></i>Toque aqui no topo para soltar cubos de espuma</p>
+    </div>
+    <div class="col" id="col">
+      <div class="ph a clip" data-depth="10" style="--d:.2s"><div class="fl" style="height:100%"><img src="assets/hero-1100.webp" srcset="assets/hero-640.webp 640w, assets/hero-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Menino saltando sobre um rolo de espuma no Canguru Park" fetchpriority="high" decoding="async"></div></div>
+      <div class="ph b clip" data-depth="22" style="--d:.4s"><div class="fl b2" style="height:100%"><img src="assets/ninja2-1100.webp" srcset="assets/ninja2-640.webp 640w, assets/ninja2-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Menina no desafio ninja"></div></div>
+      <div class="ph c clip" data-depth="34" style="--d:.6s"><div class="fl c2" style="height:100%"><img src="assets/espuma-1100.webp" srcset="assets/espuma-640.webp 640w, assets/espuma-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Menina na piscina de espuma"></div></div>
+      <div class="badge" data-r style="--d:1s"><img src="assets/canguru.png" alt="">Galpão climatizado</div>
+    </div>
+  </div>
+  <div class="scrollhint" aria-hidden="true"></div>
+</section>
+
+<style>
+.mq{overflow:hidden;border-block:1px solid var(--ln);padding:22px 0;background:var(--bk2)}
+.mq .tr{display:flex;width:max-content;animation:mq 38s linear infinite}
+.mq:hover .tr{animation-play-state:paused}
+.mq span{font:400 clamp(30px,4vw,52px) Anton,sans-serif;text-transform:uppercase;padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:52px}
+.mq span:nth-child(3n+1){color:var(--gr)}.mq span:nth-child(3n+2){-webkit-text-stroke:1.5px var(--ink);color:transparent}.mq span:nth-child(3n){color:var(--pk)}
+.mq span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--or)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div class="tr" id="mq"></div></div>
+
+<style>
+.man .wrap{max-width:1080px}
+.man p{font:400 clamp(30px,4.2vw,58px)/1.12 Anton,sans-serif;text-transform:uppercase;margin:0}
+.man p span{color:#3a3a44;transition:color .4s}
+.man p span.on{color:var(--ink)}
+.man p span.on.k{color:var(--gr)}
+</style>
+<section class="man band" aria-label="Sobre o Canguru Park">
+  <svg class="zz" viewBox="0 0 1240 34" preserveAspectRatio="none" aria-hidden="true" data-zz><path stroke="#ff4fd8" d="M2 17 L42 4 L82 30 L122 4 L162 30 L202 4 L242 30 L282 4 L322 30 L362 4 L402 30 L442 4 L482 30 L522 4 L562 30 L602 4 L642 30 L682 4 L722 30 L762 4 L802 30 L842 4 L882 30 L922 4 L962 30 L1002 4 L1042 30 L1082 4 L1122 30 L1162 4 L1202 30 L1238 17"/></svg>
+  <div class="wrap" style="margin-top:48px"><p id="man">Aqui a energia da criançada vira <k>salto</k>, risada e <k>aventura</k>. Monitores de olho em cada pulo, música alta, luz neon e um parque inteiro feito para <k>a família</k> se divertir junta.</p></div>
+</section>
+
+<style>
+.att{background:var(--bk2)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:18px 48px;flex-wrap:wrap;margin-bottom:56px}
+.head .lead{margin:0;max-width:44ch}
+.al{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:start}
+.rows{border-top:1px solid var(--ln)}
+.row{all:unset;box-sizing:border-box;display:grid;grid-template-columns:54px minmax(0,1fr);gap:4px 18px;width:100%;padding:22px 6px;border-bottom:1px solid var(--ln);cursor:pointer;transition:padding .4s var(--ease)}
+.row:focus-visible{outline:2px solid var(--pk);outline-offset:-2px}
+.row .ix{font:400 18px Anton,sans-serif;color:var(--mut);padding-top:8px;transition:color .4s}
+.row .nm{font:400 clamp(30px,3.4vw,46px)/1.05 Anton,sans-serif;text-transform:uppercase;color:#6c6c78;transition:color .4s,transform .5s var(--ease)}
+.row .ds{grid-column:2;color:var(--mut);font-size:15.5px;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s var(--ease),opacity .5s}
+.row .mi{display:none}
+.row.on{padding-left:14px}.row.on .nm{color:var(--c);transform:translateX(6px)}.row.on .ix{color:var(--c)}
+.row.on .ds{max-height:120px;opacity:1;margin-top:6px}
+.frame{position:sticky;top:110px;aspect-ratio:4/5;border-radius:30px;overflow:hidden;background:var(--bk);box-shadow:0 0 0 2px var(--fc,var(--gr)),0 0 80px -20px var(--fc,var(--gr));transition:box-shadow .6s}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .8s var(--ease),transform 1.4s var(--ease)}
+.frame img.on{opacity:1;transform:none}
+.frame .lbl{position:absolute;left:18px;bottom:18px;z-index:2;background:rgba(15,15,17,.75);backdrop-filter:blur(8px);padding:8px 16px;border-radius:999px;font-weight:600;font-size:14px}
+@media(max-width:860px){.al{grid-template-columns:1fr}.frame{display:none}.row .mi{display:block;grid-column:1/-1;border-radius:20px;aspect-ratio:4/3;width:100%;object-fit:cover;margin-top:14px}.row .ds{max-height:none;opacity:1;margin-top:6px}.row .nm{color:var(--c)}}
+</style>
+<section class="att band" id="atracoes">
+  <div class="wrap">
+    <div class="head"><h2 data-r>Nossas <span class="g">atrações</span></h2><p class="lead" data-r style="--d:.15s">Acesso a todos os brinquedos, com uma equipe de monitores acompanhando cada atividade.</p></div>
+    <div class="al">
+      <p class="swipe">Deslize para ver todas</p>
+      <div class="rows" id="rows"></div>
+      <div class="frame" id="frame" aria-hidden="true"><span class="lbl" id="flbl"></span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.party .top2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;margin-bottom:90px}
+.inc{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:14px}
+.inc li{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--ln);font-weight:400}
+.inc li svg{flex:none}
+.ppic{aspect-ratio:4/5;position:relative}
+.ppic .ph{inset:0}
+.ppic .ph img{transition:transform 1.4s var(--ease)}.ppic:hover .ph img{transform:scale(1.05)}
+.pk3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;perspective:1000px}
+.pk{position:relative;border-radius:28px;padding:34px 30px 30px;background:linear-gradient(160deg,#1d1d23,#141418);border:1px solid var(--ln);transform-style:preserve-3d;transition:transform .5s var(--ease),border-color .4s;overflow:hidden}
+.pk::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:var(--c);filter:blur(80px);opacity:.25;right:-90px;top:-90px;transition:opacity .5s}
+.pk:hover{border-color:var(--c)}.pk:hover::before{opacity:.5}
+.pk h3{font-size:clamp(34px,3.2vw,46px);color:var(--c);position:relative}
+.pk .wh{position:relative;margin:12px 0 20px;font-weight:600}
+.pk ul{position:relative;list-style:none;padding:0;margin:0 0 28px;display:grid;gap:10px;color:var(--mut);font-size:15.5px}
+.pk ul li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--c);margin-right:12px;vertical-align:middle}
+.pk .btn{position:relative;border-color:var(--c);color:var(--ink);width:100%}
+.pk .btn:hover{background:var(--c);color:#0f0f11}
+.pay{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:center;margin-top:44px;color:var(--mut);font-size:15px}
+.pay b{color:var(--ink);font-weight:600}
+@media(max-width:900px){.party .top2,.pk3{grid-template-columns:1fr}}
+</style>
+<section class="party band" id="festas">
+  <div class="glow" style="width:460px;height:460px;background:var(--or);right:-200px;top:10%;opacity:.18"></div>
+  <div class="wrap">
+    <div class="top2">
+      <div>
+        <h2 data-r>Um parque <span class="g">inteirinho</span> para você e seus convidados</h2>
+        <p class="lead" data-r style="--d:.1s;margin-top:22px">Pacotes acessíveis e sob medida, com uma experiência imersiva que encanta crianças e adultos. Cada pacote é contado por jumper, ou seja, por pessoa que vai pular.</p>
+        <ul class="inc">
+          <li data-r style="--d:.15s"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#19f05c" stroke-width="1.5"/><path d="M7 12.5l3 3 7-7" fill="none" stroke="#19f05c" stroke-width="2" stroke-linecap="round"/></svg>Acesso aos trampolins e a todas as atrações</li>
+          <li data-r style="--d:.22s"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#ff4fd8" stroke-width="1.5"/><path d="M7 12.5l3 3 7-7" fill="none" stroke="#ff4fd8" stroke-width="2" stroke-linecap="round"/></svg>Equipe de monitores acompanhando</li>
+          <li data-r style="--d:.29s"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#ff9447" stroke-width="1.5"/><path d="M7 12.5l3 3 7-7" fill="none" stroke="#ff9447" stroke-width="2" stroke-linecap="round"/></svg>Espaço de eventos com copa equipada</li>
+          <li data-r style="--d:.36s"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#2ea8e0" stroke-width="1.5"/><path d="M7 12.5l3 3 7-7" fill="none" stroke="#2ea8e0" stroke-width="2" stroke-linecap="round"/></svg>Som, iluminação e ambiente climatizado</li>
+        </ul>
+      </div>
+      <div class="ppic"><div class="ph clip"><img src="assets/monitores-1100.webp" srcset="assets/monitores-640.webp 640w, assets/monitores-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Monitor do Canguru Park acompanhando crianças na cama elástica" loading="lazy"></div></div>
+    </div>
+
+    <p class="swipe">Deslize para ver os pacotes</p>
+    <div class="pk3">
+      <article class="pk tilt" data-r style="--c:var(--or)"><h3>Pacote Laranja</h3><p class="wh">Terça a sexta · 16h às 22h</p>
+        <ul><li>De 10 a 50 jumpers</li><li>1, 2 ou 3 horas de trampolins e espaço de festa</li><li>Com 40 ou 50 jumpers, o parque fica exclusivo para você</li></ul>
+        <a class="btn" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20do%20Pacote%20Laranja." target="_blank" rel="noopener">Pedir orçamento</a></article>
+      <article class="pk tilt" data-r style="--c:var(--pk);--d:.12s"><h3>Pacote Rosa</h3><p class="wh">Sábados, domingos e feriados · 16h às 22h</p>
+        <ul><li>De 10 a 50 jumpers</li><li>1, 2 ou 3 horas de trampolins e espaço de festa</li><li>Com 40 ou 50 jumpers, o parque fica exclusivo para você</li></ul>
+        <a class="btn" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20do%20Pacote%20Rosa." target="_blank" rel="noopener">Pedir orçamento</a></article>
+      <article class="pk tilt" data-r style="--c:var(--gr);--d:.24s" id="excursoes"><h3>Excursões</h3><p class="wh">Terça a quinta · 16h às 22h</p>
+        <ul><li>Para escolas, igrejas e outros grupos</li><li>De 20 a 50 jumpers, 2 ou 3 horas</li><li>Com 40 ou 50 jumpers, o parque fica exclusivo para o grupo</li></ul>
+        <a class="btn" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Quero%20agendar%20uma%20excurs%C3%A3o%20no%20Canguru%20Park." target="_blank" rel="noopener">Agendar excursão</a></article>
+    </div>
+    <p class="pay" data-r><span><b>Até 3x sem juros</b> no cartão</span><span><b>Desconto</b> no PIX, débito ou dinheiro</span><span>Decoração e buffet <b>à parte</b></span></p>
+  </div>
+</section>
+
+<style>
+.spaces{background:var(--bk2)}
+.sp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.sp article{position:relative}
+.sp .ph{position:relative;aspect-ratio:4/3.1}
+.sp .ph img{transition:transform 1.4s var(--ease)}.sp article:hover .ph img{transform:scale(1.06)}
+.sp .tx{padding:26px 4px 0}
+.sp h3{font-size:clamp(32px,3.2vw,44px)}
+.sp p{margin:10px 0 0;color:var(--mut);max-width:46ch}
+.cap{display:inline-flex;margin-top:16px;padding:6px 16px;border-radius:999px;border:1px solid var(--c);color:var(--c);font-weight:600;font-size:14px}
+.sp article:nth-child(2){margin-top:90px}
+@media(max-width:760px){.sp{grid-template-columns:1fr}.sp article:nth-child(2){margin-top:0}}
+</style>
+<section class="spaces band" id="espacos">
+  <div class="wrap">
+    <div class="head"><h2 data-r>Espaços para <span class="p">comemorar</span></h2><p class="lead" data-r style="--d:.15s">É aqui que ficam a mesa do bolo e os convidados enquanto a criançada pula.</p></div>
+    <div class="sp">
+      <article><div class="ph clip"><img src="assets/conexao-1100.webp" srcset="assets/conexao-640.webp 640w, assets/conexao-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Espaço Conexão, com mesas de frente para os trampolins" loading="lazy"></div>
+        <div class="tx" data-r><h3 class="g">Espaço Conexão</h3><p>Área na frente do parque, aberta e arejada, com vista direta para os trampolins.</p><span class="cap" style="--c:var(--gr)">Até 20 pessoas</span></div></article>
+      <article><div class="ph clip"><img src="assets/prime-1100.webp" srcset="assets/prime-640.webp 640w, assets/prime-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Espaço Prime com mesas redondas e decoração de festa" loading="lazy"></div>
+        <div class="tx" data-r><h3 class="p">Espaço Prime</h3><p>Ambiente mais reservado, com copa equipada (geladeira e micro-ondas), som privativo e climatização.</p><span class="cap" style="--c:var(--pk)">A partir de 20 jumpers</span></div></article>
+    </div>
+  </div>
+</section>
+
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;left:4%;right:4%;top:34px;height:2px;background:linear-gradient(90deg,var(--gr),var(--pk),var(--or),var(--cy));transform:scaleX(0);transform-origin:left;transition:transform 1.6s var(--ease)}
+.steps.in::before{transform:scaleX(1)}
+.st{position:relative}
+.st .n{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:var(--bk);border:2px solid var(--c);color:var(--c);font:400 30px Anton,sans-serif;margin-bottom:22px;box-shadow:0 0 30px -6px var(--c)}
+.st h3{font-size:26px}
+.st p{margin:10px 0 0;color:var(--mut);font-size:15.5px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.steps::before{display:none}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="reservar">
+  <svg class="zz" viewBox="0 0 1240 34" preserveAspectRatio="none" aria-hidden="true" data-zz><path stroke="#19f05c" d="M2 17 L42 4 L82 30 L122 4 L162 30 L202 4 L242 30 L282 4 L322 30 L362 4 L402 30 L442 4 L482 30 L522 4 L562 30 L602 4 L642 30 L682 4 L722 30 L762 4 L802 30 L842 4 L882 30 L922 4 L962 30 L1002 4 L1042 30 L1082 4 L1122 30 L1162 4 L1202 30 L1238 17"/></svg>
+  <div class="wrap" style="margin-top:56px">
+    <div class="head"><h2 data-r>Como reservar <span class="g">sua festa</span></h2><p class="lead" data-r style="--d:.15s">Em quatro passos, a data fica garantida.</p></div>
+    <div class="steps" data-r>
+      <div class="st" style="--c:var(--gr)"><div class="n">1</div><h3>Chame no WhatsApp</h3><p>Conte a data, o horário e quantas pessoas vão pular.</p></div>
+      <div class="st" style="--c:var(--pk)"><div class="n">2</div><h3>Escolha o pacote</h3><p>Defina o pacote, a duração e o espaço: Conexão ou Prime.</p></div>
+      <div class="st" style="--c:var(--or)"><div class="n">3</div><h3>Garanta a data</h3><p>Pague o sinal e quite o restante até 2 dias antes do evento.</p></div>
+      <div class="st" style="--c:var(--cy)"><div class="n">4</div><h3>É só pular</h3><p>Traga a decoração e o bolo. A diversão fica por nossa conta.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.rules .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:start}
+.rl{list-style:none;padding:0;margin:34px 0 0;border-top:1px solid var(--ln)}
+.rl li{padding:22px 0;border-bottom:1px solid var(--ln);color:var(--mut)}
+.rl b{display:block;font:400 24px Anton,sans-serif;text-transform:uppercase;color:var(--ink);margin-bottom:4px}
+.sock{position:relative;border-radius:30px;padding:40px 34px;background:var(--gr);color:#0f0f11;overflow:hidden}
+.sock h3{font-size:clamp(34px,3.6vw,50px)}
+.sock p{margin:16px 0 0;font-weight:400}
+.sock .ic{position:absolute;right:-30px;bottom:-40px;width:220px;opacity:.16;animation:sw 6s ease-in-out infinite}
+@keyframes sw{50%{transform:rotate(-8deg) translateY(-10px)}}
+@media(max-width:860px){.rules .wrap{grid-template-columns:1fr}}
+</style>
+<section class="rules band" id="regras">
+  <div class="wrap">
+    <div>
+      <h2 data-r>Bom saber <span class="o">antes de vir</span></h2>
+      <ul class="rl">
+        <li data-r><b>Não está incluído no pacote</b>Decoração, comidas, bebidas e meia antiderrapante.</li>
+        <li data-r style="--d:.1s"><b>Bebidas</b>Devem ser adquiridas no próprio parque. Combine tudo com antecedência.</li>
+        <li data-r style="--d:.2s"><b>Confetes</b>Não é permitido o uso de confetes ou materiais parecidos dentro do espaço.</li>
+      </ul>
+    </div>
+    <div class="sock" data-r style="--d:.2s">
+      <h3>Meia antiderrapante obrigatória</h3>
+      <p>Para pular nos trampolins, é obrigatório usar meia antiderrapante. Você pode trazer a sua de casa ou comprar a meia exclusiva do Canguru Park no próprio parque.</p>
+      <p>Ela garante mais segurança e controle nos saltos e ainda vira uma ótima lembrancinha para os convidados da festa.</p>
+      <svg class="ic" viewBox="0 0 100 120" aria-hidden="true"><path d="M30 0h36v62c0 6 4 10 10 14l10 7c10 7 12 20 5 29-6 8-17 10-26 5L18 92C8 86 4 76 6 66l6-18c2-5 4-10 4-16V0z" fill="#0f0f11"/></svg>
+    </div>
+  </div>
+</section>
+
+<style>
+.gal{background:var(--bk2);overflow:hidden}
+.grow{display:flex;gap:16px;width:max-content;animation:mq 60s linear infinite}
+.grow.rev{animation-direction:reverse;animation-duration:70s;margin-top:16px}
+.gal:hover .grow{animation-play-state:paused}
+.grow figure{flex:none;width:clamp(200px,22vw,300px);aspect-ratio:3/4;margin:0;border-radius:22px;overflow:hidden}
+.grow.rev figure{aspect-ratio:4/3;width:clamp(240px,28vw,380px)}
+.grow img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease),filter .6s;filter:saturate(.9)}
+.grow figure:hover img{transform:scale(1.08);filter:saturate(1.15)}
+</style>
+<section class="gal band" id="galeria" style="padding-inline:0">
+  <div class="wrap" style="padding-inline:max(5vw,18px)"><div class="head"><h2 data-r>Chama as crianças, <span class="o">junta a família</span></h2></div></div>
+  <div class="grow" id="g1"></div>
+  <div class="grow rev" id="g2"></div>
+</section>
+
+
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,80px);align-items:start}
+.qs{border-top:1px solid var(--ln)}
+.q{border-bottom:1px solid var(--ln)}
+.q button{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 4px;cursor:pointer;font-weight:600;font-size:18px}
+.q button:focus-visible{outline:2px solid var(--pk);outline-offset:2px}
+.q button i{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid #55555f;position:relative;transition:transform .5s var(--ease),background .3s,border-color .3s}
+.q button i::before,.q button i::after{content:"";position:absolute;left:10px;right:10px;top:16px;height:2px;background:var(--ink)}
+.q button i::after{transform:rotate(90deg);transition:transform .5s var(--ease)}
+.q.op button i{background:var(--gr);border-color:var(--gr);transform:rotate(180deg)}.q.op button i::before,.q.op button i::after{background:#0f0f11}.q.op button i::after{transform:rotate(0)}
+.q .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.q.op .a{grid-template-rows:1fr}
+.q .a>div{overflow:hidden;color:var(--mut)}
+.q .a p{margin:0 0 24px;max-width:60ch}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr}}
+</style>
+<section class="faq band" id="duvidas" style="background:var(--bk2)">
+  <div class="wrap">
+    <div><h2 data-r>Dúvidas <span class="p">frequentes</span></h2><p class="lead" data-r style="--d:.1s;margin-top:20px">Não encontrou a sua? Fale com a gente no WhatsApp.</p></div>
+    <div class="qs" id="qs"></div>
+  </div>
+</section>
+
+<style>
+.onde .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center}
+.info dl{margin:36px 0 0;display:grid;border-top:1px solid var(--ln)}
+.info dl div{padding:18px 0;border-bottom:1px solid var(--ln);display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px}
+.info dt{font:400 18px Anton,sans-serif;text-transform:uppercase;color:var(--gr)}
+.info dd{margin:0;font-weight:400}
+.mapc{position:relative;aspect-ratio:4/3.6}
+.mapc .ph{inset:0}
+.mapc .ph img{filter:brightness(.5)}
+.mapc .ov{position:absolute;left:22px;right:22px;bottom:22px;z-index:2;background:rgba(15,15,17,.8);backdrop-filter:blur(12px);border:1px solid var(--ln);border-radius:22px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.mapc .ov strong{font:400 26px Anton,sans-serif;text-transform:uppercase;display:block}
+.pin{position:absolute;left:50%;top:34%;z-index:2;translate:-50% 0;animation:hop2 1.6s cubic-bezier(.33,0,.4,1) infinite}
+.pin img{width:70px;height:70px;filter:drop-shadow(0 8px 16px rgba(0,0,0,.6))}
+@media(max-width:860px){.onde .wrap{grid-template-columns:1fr}.info dl div{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="onde band" id="onde">
+  <div class="wrap">
+    <div class="info">
+      <h2 data-r>Como <span class="p">chegar</span></h2>
+      <dl>
+        <div data-r><dt>Endereço</dt><dd>Av. Brasil, Qd. B, Lt. 13, Residencial Eldorado, Nova Mutum/MT, ao lado da academia Oxgym.</dd></div>
+        <div data-r style="--d:.08s"><dt>Funcionamento</dt><dd>Terça a domingo e feriados, das 16h às 22h.</dd></div>
+        <div data-r style="--d:.16s"><dt>WhatsApp</dt><dd><a href="https://wa.me/5565999020891" target="_blank" rel="noopener">(65) 99902-0891</a></dd></div>
+        <div data-r style="--d:.24s"><dt>Instagram</dt><dd><a href="https://www.instagram.com/canguru.park/" target="_blank" rel="noopener">@canguru.park</a></dd></div>
+      </dl>
+    </div>
+    <div class="mapc">
+      <div class="ph clip"><img src="assets/giro-1100.webp" srcset="assets/giro-640.webp 640w, assets/giro-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Vista do galpão do Canguru Park" loading="lazy"></div>
+      <div class="pin" aria-hidden="true"><img src="assets/canguru.png" alt=""></div>
+      <div class="ov"><div><strong>Canguru Park</strong><span style="color:var(--mut)">Av. Brasil · Nova Mutum/MT</span></div>
+        <a class="btn" style="background:var(--or);color:#0f0f11" href="https://www.google.com/maps/search/?api=1&query=Canguru+Park+Avenida+Brasil+Nova+Mutum+MT" target="_blank" rel="noopener">Abrir no mapa</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{text-align:center;overflow:hidden;background:radial-gradient(ellipse at 50% 120%,rgba(255,79,216,.35),transparent 60%),var(--bk)}
+.cta h2{font-size:clamp(64px,12vw,180px);line-height:.9}
+.cta p{font-size:19px;margin:20px auto 34px;max-width:40ch;color:var(--mut)}
+.run{position:relative;height:110px;margin-bottom:10px}
+.run img{position:absolute;left:0;bottom:0;width:90px;height:90px;animation:run 7s linear infinite}
+@keyframes run{0%{left:-100px}100%{left:calc(100% + 10px)}}
+.run img{--h:0}
+.run .hp{position:absolute;inset:0;animation:bounce .58s cubic-bezier(.33,0,.4,1) infinite}
+@keyframes bounce{50%{transform:translateY(-40px)}}
+.foot{padding:30px max(5vw,18px);font-size:14px;color:var(--mut);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;max-width:1340px;margin:0 auto;align-items:center;border-top:1px solid var(--ln)}
+.foot img{height:40px;width:auto}
+.float{position:fixed;right:calc(20px + env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));z-index:40;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.float::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ping 2.2s infinite}
+@keyframes ping{to{transform:scale(1.6);opacity:0}}
+</style>
+<section class="cta band">
+  <div class="run" aria-hidden="true"><div class="hp"><img src="assets/canguru.png" alt=""></div></div>
+  <h2 data-r><span class="g">Bora</span> <span class="p">pular?</span></h2>
+  <p data-r style="--d:.1s">Chame a gente no WhatsApp, conte a data e quantas pessoas vão pular. Nós cuidamos do resto.</p>
+  <a class="btn wa" data-r style="--d:.2s" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Quero%20reservar%20no%20Canguru%20Park." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</section>
+<footer class="foot">
+  <img src="assets/logo.png" alt="Canguru Park" loading="lazy">
+  <span>Canguru Park Ltda · CNPJ 56.203.703/0001-71 · Nova Mutum/MT</span>
+</footer>
+<a class="float" href="https://wa.me/5565999020891" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+</a>
+
+
+<style>
+/* escala geral mais compacta */
+body{font-size:16px}
+.band{padding:clamp(56px,7vw,112px) max(5vw,18px)}
+h2{font-size:clamp(34px,4.8vw,66px)}
+.lead{font-size:clamp(16px,1.3vw,18px)}
+.btn{min-height:50px;padding:0 24px;font-size:14.5px}
+.head{margin-bottom:40px}
+.hero{min-height:92svh;padding-top:100px}
+.hero h1{font-size:clamp(46px,7.6vw,110px)}
+.col{max-height:600px}
+.mq{padding:16px 0}.mq span{font-size:clamp(24px,3vw,40px);gap:40px;padding:0 20px}
+.man p{font-size:clamp(24px,3.3vw,46px)}
+.row{padding:18px 6px}.row .nm{font-size:clamp(26px,2.8vw,38px)}
+.frame{top:96px}
+.party .top2{margin-bottom:64px}
+.pk{padding:28px 26px 26px}.pk h3{font-size:clamp(30px,2.8vw,40px)}
+.sp article:nth-child(2){margin-top:60px}
+.sp h3{font-size:clamp(28px,2.6vw,38px)}
+.st .n{width:58px;height:58px;font-size:26px}.steps::before{top:29px}
+.sock{padding:32px 28px}.sock h3{font-size:clamp(28px,3vw,42px)}
+.grow figure{width:clamp(170px,18vw,250px)}.grow.rev figure{width:clamp(200px,23vw,320px)}
+.cta h2{font-size:clamp(52px,9vw,140px)}
+.q button{font-size:16.5px;padding:20px 4px}
+
+/* celular */
+@media(max-width:600px){
+ body{font-size:15.5px;line-height:1.6}
+ .band{padding:52px 18px}
+ h2{font-size:clamp(32px,9vw,40px)}
+ h3{font-size:22px}
+ .top .in{padding:10px 16px}.top img{height:38px}
+ .nav .btn{min-height:40px;padding:0 16px;font-size:13px}.burg{width:40px;height:40px}.burg i{left:11px;right:11px}.burg i:nth-child(1){top:14px}.burg i:nth-child(2){top:19px}.burg i:nth-child(3){top:24px}
+ .mnav a{font-size:36px}
+ .hero{min-height:auto;padding-top:86px;padding-bottom:40px}
+ .hero h1{font-size:clamp(44px,13vw,58px)}
+ .hero .lead{margin:18px 0 24px}
+ .acts{flex-direction:column}.acts .btn{width:100%}
+ .facts{flex-direction:column;gap:6px;margin-top:22px;font-size:14px}
+ .col{aspect-ratio:1/.95;margin-top:8px}
+ .ph{border-radius:20px}
+ .badge{font-size:12.5px;padding:6px 14px 6px 6px;bottom:14%}.badge img{width:30px;height:30px}
+ .glow{width:280px!important;height:280px!important;filter:blur(70px)}
+ .mq{padding:12px 0}.mq span{font-size:24px;gap:28px;padding:0 14px}.mq span::after{width:8px;height:8px}
+ .man p{font-size:26px;line-height:1.15}
+ .head{margin-bottom:26px;gap:10px}
+ .row{grid-template-columns:34px minmax(0,1fr);gap:2px 10px;padding:16px 0}
+ .row .ix{font-size:15px;padding-top:6px}
+ .row .nm{font-size:26px}
+ .row .ds{font-size:14.5px}
+ .row .mi{aspect-ratio:16/10;border-radius:16px;margin-top:12px}
+ .party .top2{margin-bottom:40px;gap:28px}
+ .inc{margin-top:22px;gap:4px}.inc li{padding:12px 0;font-size:15px}
+ .ppic{aspect-ratio:4/3}
+ .pk3{gap:14px}
+ .pk{padding:24px 22px;border-radius:22px}.pk h3{font-size:32px}.pk .wh{margin:8px 0 14px;font-size:14.5px}.pk ul{font-size:14.5px;margin-bottom:20px}
+ .pay{flex-direction:column;align-items:center;gap:6px;margin-top:28px;font-size:14px;text-align:center}
+ .sp{gap:34px}.sp .ph{aspect-ratio:16/11}.sp .tx{padding-top:16px}.sp h3{font-size:30px}.sp p{font-size:15px}
+ .steps{gap:20px}
+ .st{display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 16px;align-items:start}
+ .st .n{width:50px;height:50px;font-size:22px;margin:0;grid-row:span 2}
+ .st h3{font-size:22px;padding-top:4px}.st p{margin-top:4px;font-size:14.5px}
+ .rl{margin-top:20px}.rl li{padding:16px 0;font-size:15px}.rl b{font-size:20px}
+ .sock{padding:26px 22px;border-radius:22px}.sock h3{font-size:30px}.sock p{font-size:15px}.sock .ic{width:150px}
+ .grow{gap:10px}.grow.rev{margin-top:10px}
+ .grow figure{width:150px;border-radius:16px}.grow.rev figure{width:190px}
+ .q button{font-size:15.5px;padding:18px 2px;gap:14px}.q button i{width:30px;height:30px}.q button i::before,.q button i::after{left:8px;right:8px;top:14px}
+ .q .a p{font-size:14.5px;margin-bottom:18px}
+ .info dl{margin-top:22px}.info dl div{padding:14px 0}.info dt{font-size:16px}.info dd{font-size:15px}
+ .mapc{aspect-ratio:4/4.2}.mapc .ov{left:12px;right:12px;bottom:12px;padding:16px 18px}.mapc .ov .btn{width:100%}.pin img{width:54px;height:54px}
+ .cta h2{font-size:58px}.cta p{font-size:16px;margin:14px auto 24px}.run{height:80px}.run img{width:64px;height:64px}
+ .foot{flex-direction:column;align-items:flex-start;padding:24px 18px 90px;font-size:13px}
+ .float{width:54px;height:54px;right:14px;bottom:14px}.float svg{width:28px;height:28px}
+
+}
+
+@media(max-width:760px){.sp article:nth-child(2){margin-top:0}}
+/* celular: atrações e pacotes em carrossel deslizável */
+.swipe{display:none;font-size:13.5px;color:var(--mut);margin:-8px 0 14px;align-items:center;gap:8px}
+.swipe::after{content:"";width:28px;height:2px;background:var(--gr);animation:sw2 1.4s ease-in-out infinite}
+@keyframes sw2{50%{transform:translateX(8px)}}
+@media(max-width:860px){
+ .swipe{display:flex}
+ .rows{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;border:0;margin:0 -18px;padding:0 18px 8px;scrollbar-width:none}
+ .rows::-webkit-scrollbar{display:none}
+ .row{flex:0 0 80%;scroll-snap-align:center;display:flex;flex-direction:column;border:1px solid var(--ln);border-radius:20px;padding:12px 12px 18px;background:var(--bk)}
+ .row.on{padding-left:12px}.row.on .nm{transform:none}
+ .row .mi{order:-1;margin:0 0 14px;aspect-ratio:4/3.2}
+ .row .ix{display:none}
+ .row .nm{font-size:26px}
+ .row .ds{margin-top:6px}
+ .pk3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:4px 18px 10px;scrollbar-width:none}
+ .pk3::-webkit-scrollbar{display:none}
+ .pk{flex:0 0 84%;scroll-snap-align:center;display:flex;flex-direction:column}
+ .pk .btn{margin-top:auto}
+}
+
+/* ===== diversão ===== */
+.prog{position:fixed;left:0;right:0;bottom:0;height:3px;z-index:60;pointer-events:none}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gr),var(--pk),var(--or))}
+.prog img{position:absolute;bottom:3px;width:30px;height:30px;margin-left:-15px;transition:opacity .3s;opacity:0}
+.prog.hop img{animation:phop .45s cubic-bezier(.33,0,.4,1) infinite}
+@keyframes phop{50%{transform:translateY(-9px) rotate(-8deg)}}
+.cube{position:fixed;z-index:70;width:var(--s);height:var(--s);border-radius:5px;pointer-events:none;box-shadow:inset 0 -4px 0 rgba(0,0,0,.18),0 0 14px -2px var(--c);background:var(--c)}
+.fc{position:absolute;border-radius:8px;opacity:.5;animation:fcube 14s ease-in-out infinite;pointer-events:none}
+@keyframes fcube{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-40px) rotate(calc(var(--r) + 40deg))}}
+.tip{font-size:13px;color:var(--mut);margin-top:14px;display:flex;align-items:center;gap:8px}
+.tip i{width:10px;height:10px;border-radius:3px;background:var(--pk);animation:fcube 3s ease-in-out infinite;--r:10deg}
+.zz{display:block;width:min(1240px,90vw);height:34px;margin:0 auto;overflow:visible}
+.zz path{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 2.2s var(--ease)}
+.zz.in path{stroke-dashoffset:0}
+@media(hover:hover){.btn:hover{animation:boing .5s var(--ease)}}
+@keyframes boing{0%{transform:scale(1)}30%{transform:scale(1.08,.9)}55%{transform:scale(.95,1.06) translateY(-4px)}80%{transform:scale(1.02,.98)}100%{transform:translateY(-3px)}}
+.grow figure:nth-child(odd){rotate:-2deg}.grow figure:nth-child(even){rotate:2deg}
+.grow figure{transition:rotate .5s var(--ease),scale .5s var(--ease)}
+.grow figure:hover{rotate:0deg;scale:1.04;z-index:2}
+.badge{cursor:pointer}.badge.big img{animation:bigjump .9s cubic-bezier(.33,0,.4,1)}
+@keyframes bigjump{50%{transform:translateY(-70px) rotate(-14deg) scale(1.3)}}
+.cta h2 span{display:inline-block;cursor:pointer;transition:transform .3s var(--ease)}
+.cta h2 span:hover{animation:boing .6s var(--ease)}
+.band:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}
+.att.band{content-visibility:visible}
+/* toque: sem efeitos de hover pesados */
+@media(hover:none){.btn::after{display:none}.ph img,.grow img{transition:none}}
+</style>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* atrações */
+const C=['var(--gr)','var(--pk)','var(--or)','var(--cy)'];
+const A=[
+ ['Free Jump','Camas elásticas conectadas que dão liberdade aos saltos, com muita diversão e risadas entre amigos e família.','bolas'],
+ ['Desafio Ninja','Um percurso cheio de obstáculos para desviar e se pendurar. Aqui, você se sente um verdadeiro ninja.','ninja2'],
+ ['Piscina de espuma','Um mar de cubos macios para pular, mergulhar e brincar sem medo.','espuma2'],
+ ['SwingBall','Uma grande bola presa ao teto, feita para balançar. É preciso equilíbrio para não cair.','swing2'],
+ ['Batalha de cotonete','Duelo de almofadões em cima da trave, com a piscina de espuma esperando quem perder o equilíbrio.','cotonete'],
+ ['Basquete','Os trampolins dão aquele up no jogo e permitem até as famosas enterradas no aro.','basquete'],
+ ['Percurso parkour','Subidas, rampas e trampolins: obstáculos que aumentam a adrenalina.','parkour'],
+ ['Giro radical','Cama elástica com barras que giram: pule na hora certa e não deixe que elas te alcancem.','giro'],
+ ['Parede de escalada','Com o apoio dos monitores, a criançada conquista as agarras mais difíceis e mais altas.','arena'],
+ ['Half pipe','Trampolins inclinados formam um half pipe para saltar de um lado para o outro.','g3']
+];
+$('#rows').innerHTML=A.map(([t,d,i],k)=>`<button class="row" data-i="${k}" style="--c:${C[k%4]}"><span class="ix">${String(k+1).padStart(2,'0')}</span><span class="nm">${t}</span><span class="ds">${d}</span><img class="mi" src="assets/${i}-640.webp" srcset="assets/${i}-640.webp 640w, assets/${i}-1100.webp 1100w" sizes="(max-width:860px) 80vw, 45vw" alt="${t} no Canguru Park" loading="lazy"></button>`).join('');
+const fr=$('#frame');
+fr.insertAdjacentHTML('afterbegin',A.map(([t,,i],k)=>`<img src="assets/${i}-640.webp" srcset="assets/${i}-640.webp 640w, assets/${i}-1100.webp 1100w" sizes="(max-width:860px) 80vw, 45vw" alt="" data-i="${k}" loading="lazy">`).join(''));
+const setA=k=>{$$('.row').forEach(r=>r.classList.toggle('on',+r.dataset.i===k));$$('#frame img').forEach(m=>m.classList.toggle('on',+m.dataset.i===k));fr.style.setProperty('--fc',C[k%4]);$('#flbl').textContent=A[k][0]};
+$$('.row').forEach(r=>{r.addEventListener('mouseenter',()=>setA(+r.dataset.i));r.addEventListener('focus',()=>setA(+r.dataset.i));r.addEventListener('click',()=>setA(+r.dataset.i))});
+setA(0);
+
+
+/* dúvidas */
+const Q=[
+ ['Preciso usar meia antiderrapante?','Sim, o uso é obrigatório nos trampolins. Você pode trazer a sua de casa ou comprar a meia exclusiva do Canguru Park no próprio parque.'],
+ ['Adultos também podem pular?','Podem, sim! O parque foi pensado para crianças e adultos se divertirem juntos.'],
+ ['Posso levar decoração, bolo e salgados?','Pode. Decoração e buffet são contratados à parte, por sua conta. Já as bebidas devem ser adquiridas no próprio parque, combinadas com antecedência.'],
+ ['Dá para fechar o parque só para a minha festa?','Dá, sim. Nos pacotes com 40 ou 50 jumpers, o parque fica exclusivo para o seu evento.'],
+ ['Quais são as formas de pagamento?','Até 3x sem juros no cartão de crédito, ou sinal na reserva e o restante até 2 dias antes do evento. No PIX, débito ou dinheiro, você ganha desconto.'],
+ ['Qual é o horário de funcionamento?','De terça a domingo e feriados, das 16h às 22h. Excursões acontecem de terça a quinta.']
+];
+$('#qs').innerHTML=Q.map(([q,a],i)=>`<div class="q" data-r style="--d:${i*.06}s"><button aria-expanded="false" aria-controls="qa${i}" id="qb${i}">${q}<i aria-hidden="true"></i></button><div class="a" id="qa${i}" role="region" aria-labelledby="qb${i}"><div><p>${a}</p></div></div></div>`).join('');
+$$('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.parentElement,o=!q.classList.contains('op');q.classList.toggle('op',o);b.setAttribute('aria-expanded',o)}));
+
+/* menu celular */
+const bg=$('#burg');
+const tg=o=>{document.body.classList.toggle('mopen',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');document.documentElement.style.overflow=o?'hidden':''};
+bg.addEventListener('click',()=>tg(!document.body.classList.contains('mopen')));
+$$('#mnav a').forEach(a=>a.addEventListener('click',()=>tg(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')tg(false)});
+
+
+/* frases do carregamento */
+const LT=['Esticando as camas elásticas…','Enchendo a piscina de espuma…','Calçando as meias antiderrapantes…','Aquecendo os saltos…'];let li=0;
+const lti=setInterval(()=>{li=(li+1)%LT.length;$('#ltx').textContent=LT[li]},650);
+
+/* cubos de espuma */
+const CC=['#19f05c','#ff4fd8','#ff9447','#2ea8e0','#f4f4f6'];let live=0;
+const cubes=(x,y,n)=>{if(reduce)return;for(let i=0;i<n&&live<90;i++){live++;const c=document.createElement('span');c.className='cube';const sz=10+Math.random()*16;c.style.setProperty('--s',sz+'px');c.style.setProperty('--c',CC[i%CC.length]);document.body.appendChild(c);
+ let px=x,py=y,vx=(Math.random()-.5)*12,vy=-6-Math.random()*10,r=Math.random()*360,vr=(Math.random()-.5)*20,b=0,t0=performance.now();
+ const st=()=>{vy+=.55;px+=vx;py+=vy;r+=vr;const fl=innerHeight-sz;if(py>fl){py=fl;vy*=-.55;vx*=.8;vr*=.7;b++}
+  const age=performance.now()-t0;c.style.transform=`translate(${px}px,${py}px) rotate(${r}deg)`;c.style.opacity=age>1800?Math.max(0,1-(age-1800)/600):1;
+  if(age<2400&&b<5)requestAnimationFrame(st);else{c.remove();live--}};requestAnimationFrame(st)}};
+$('.hero').addEventListener('click',e=>{if(e.target.closest('a,button'))return;cubes(e.clientX,e.clientY,14)});
+$('.badge').addEventListener('click',e=>{e.stopPropagation();const b=$('.badge');b.classList.remove('big');void b.offsetWidth;b.classList.add('big');const r=b.getBoundingClientRect();cubes(r.left+20,r.top,20)});
+$$('.cta h2 span').forEach(sp=>sp.addEventListener('click',e=>cubes(e.clientX,e.clientY,18)));
+
+/* barra de progresso com canguru */
+let ht;const pb=$('#pbar'),pr=$('#proo'),pg=$('#prog');
+const prog=()=>{const h=document.documentElement.scrollHeight-innerHeight,p=h>0?scrollY/h:0;pb.style.width=p*100+'%';pr.style.left=`calc(${p*100}% ${p<.03?'+ 15px':p>.97?'- 15px':''})`;pr.style.opacity=p>.01&&p<.985?1:0;pg.classList.add('hop');clearTimeout(ht);ht=setTimeout(()=>pg.classList.remove('hop'),180)};
+addEventListener('scroll',prog,{passive:true});prog();
+
+/* faixa corrida */
+const M=A.map(a=>a[0]);$('#mq').innerHTML=[...M,...M].map(t=>`<span>${t}</span>`).join('');
+
+/* galeria */
+const G1=['g8','pequenos','g1','monitor','g6','freejump','g4','g2'],G2=['parque','arena','espuma','swing','g5','g3','hero'];
+const fill=(el,L,alt)=>{$(el).innerHTML=[...L,...L].map(g=>`<figure><img src="assets/${g}-640.webp" alt="${alt}" loading="lazy"></figure>`).join('')};
+fill('#g1',G1,'Crianças brincando no Canguru Park');fill('#g2',G2,'Atrações do Canguru Park');
+
+/* manifesto palavra a palavra */
+const man=$('#man');
+man.innerHTML=man.innerHTML.replace(/<k>(.*?)<\/k>/g,(m,w)=>w.split(' ').map(x=>`§k${x}`).join(' ')).split(' ').map(w=>w.startsWith('§k')?`<span class="k">${w.slice(2)}</span>`:`<span>${w}</span>`).join(' ');
+const words=[...man.querySelectorAll('span')];
+const manUp=()=>{const r=man.getBoundingClientRect(),vh=innerHeight;const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));const n=Math.round(p*words.length);words.forEach((w,i)=>w.classList.toggle('on',i<n||reduce))};
+
+/* revelar ao rolar */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;(t.classList.contains('clipw')?t.querySelectorAll(':scope>.clip'):[t]).forEach(x=>x.classList.add('in'));io.unobserve(t)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+const watch=()=>{$$('[data-zz]').forEach(z=>io.observe(z));$$('[data-r]').forEach(el=>{if(!el.closest('.hero'))io.observe(el)});$$('.clip').forEach(el=>{if(!el.closest('.hero')){el.parentElement.classList.add('clipw');io.observe(el.parentElement)}})};
+
+/* linha ativa ao rolar (desktop) */
+const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&innerWidth>860)setA(+e.target.dataset.i)}),{rootMargin:'-45% 0px -45% 0px'});
+$$('.row').forEach(r=>rio.observe(r));
+
+/* menu: some ao descer, volta ao subir */
+let ly=0;const top=$('#top');
+const onScroll=()=>{const y=scrollY;top.classList.toggle('s',y>30);top.classList.toggle('hide',y>ly&&y>500);ly=y;manUp()};
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',manUp);
+
+/* parallax da colagem */
+const col=$('#col');
+if(!reduce&&matchMedia('(pointer:fine)').matches){
+ col.parentElement.addEventListener('mousemove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;col.querySelectorAll('[data-depth]').forEach(el=>{const d=+el.dataset.depth;el.style.translate=`${-x*d}px ${-y*d}px`})});
+ $$('.tilt').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-4px)`});c.addEventListener('mouseleave',()=>{c.style.transform=''})});
+}
+
+/* carregamento */
+const lb=$('#lb'),imgs=$$('img').filter(i=>i.loading!=='lazy');let got=0;
+const tick=()=>{got++;lb.style.width=Math.min(100,15+got/imgs.length*85)+'%'};
+imgs.forEach(i=>i.complete?tick():(i.addEventListener('load',tick),i.addEventListener('error',tick)));
+const t0=performance.now();let done=false;
+const finish=()=>{if(done)return;done=true;lb.style.width='100%';setTimeout(()=>{$('#loader').classList.add('done');document.body.classList.remove('loading');document.body.classList.add('ready');$$('.hero [data-r],.hero .clip').forEach(el=>el.classList.add('in'));watch();onScroll();clearInterval(lti);setTimeout(()=>cubes(innerWidth*.5,innerHeight*.85,18),500)},reduce?0:350)};
+const ready=()=>setTimeout(finish,Math.max(0,2300-(performance.now()-t0)));
+if(document.readyState==='complete')ready();else addEventListener('load',ready);
+setTimeout(finish,4000);
+}
+</script>
+</body>
+</html>
