@@ -18,7 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:ital,wght@0,300;0,400;0,600;0,800;1,300&display=swap" rel="stylesheet">
 <style>
 /* VOICE: festa neon com acabamento de marca premium — muito ar, tipografia grande, movimento suave.
-   IDEA: o galpão à noite — escuro, luz negra, e tudo "quica" como num trampolim.
+   IDEA: o parque à noite — escuro, luz negra, e tudo "quica" como num trampolim.
    PICTURE: o canguru pulando no carregamento; fotos reais em colagem flutuante e lista com foto que troca.
    COLOUR+TYPE: preto quente, brilhos verde/rosa/laranja do logo; Anton + Montserrat leve.
    LAYOUT: loader → hero colagem → faixa corrida → manifesto → atrações → festas → espaços → regras → galeria → mapa. */
@@ -74,9 +74,9 @@ img{display:block;max-width:100%}[hidden]{display:none!important}a{color:inherit
   <div class="lw">
     <div class="llogo">
       <div class="lroo"><img src="assets/canguru.png" alt=""></div>
-      <img class="lc" src="assets/l-can.png" alt="">
-      <img class="lg" src="assets/l-guru.png" alt="">
-      <img class="lp" src="assets/l-park.png" alt="Canguru Park">
+      <img class="lc" src="assets/l-can.svg" alt="">
+      <img class="lg" src="assets/l-guru.svg" alt="">
+      <img class="lp" src="assets/l-park.svg" alt="Canguru Park">
     </div>
     <div class="lsh"></div>
     <div class="lbar"><i id="lb"></i></div>
@@ -95,6 +95,7 @@ img{display:block;max-width:100%}[hidden]{display:none!important}a{color:inherit
 .nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--gr);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
 .nav a:not(.btn):hover::after{transform:scaleX(1);transform-origin:left}
 .nav .btn{min-height:44px;padding:0 20px;font-size:14px}
+@media(max-width:1240px){.nav{gap:22px}.nav a[href="#espacos"],.nav a[href="#reservar"]{display:none}}
 .burg{display:none;width:46px;height:46px;border-radius:50%;border:1px solid #55555f;background:transparent;cursor:pointer;position:relative}
 .burg i{position:absolute;left:13px;right:13px;height:2px;background:var(--ink);transition:transform .4s var(--ease),opacity .3s}
 .burg i:nth-child(1){top:17px}.burg i:nth-child(2){top:23px}.burg i:nth-child(3){top:29px}
@@ -108,15 +109,15 @@ img{display:block;max-width:100%}[hidden]{display:none!important}a{color:inherit
 </style>
 <div class="prog" id="prog" aria-hidden="true"><i id="pbar"></i><img src="assets/canguru.png" alt="" id="proo"></div>
 <header class="top" id="top"><div class="in">
-  <a href="#inicio" aria-label="Canguru Park, início"><img src="assets/logo.png" alt="Canguru Park" width="66" height="46"></a>
+  <a href="#inicio" aria-label="Canguru Park, início"><img src="assets/logo.svg" alt="Canguru Park" width="66" height="46"></a>
   <nav class="nav" aria-label="Principal">
-    <a href="#atracoes">Atrações</a><a href="#festas">Festas</a><a href="#espacos">Espaços</a><a href="#reservar">Como reservar</a><a href="#duvidas">Dúvidas</a><a href="#onde">Como chegar</a>
+    <a href="#atracoes">Atrações</a><a href="#visita">Visita avulsa</a><a href="#festas">Festas</a><a href="#espacos">Espaços</a><a href="#reservar">Como reservar</a><a href="#duvidas">Dúvidas</a><a href="#onde">Como chegar</a>
     <a class="btn wa" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Canguru%20Park." target="_blank" rel="noopener">WhatsApp</a>
     <button class="burg" id="burg" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
   </nav>
 </div></header>
 <nav class="mnav" id="mnav" aria-label="Menu">
-  <a href="#atracoes" style="--i:1">Atrações</a><a href="#festas" style="--i:2">Festas</a><a href="#espacos" style="--i:3">Espaços</a><a href="#reservar" style="--i:4">Como reservar</a><a href="#duvidas" style="--i:5">Dúvidas</a><a href="#onde" style="--i:6">Como chegar</a>
+  <a href="#atracoes" style="--i:1">Atrações</a><a href="#visita" style="--i:1">Visita avulsa</a><a href="#festas" style="--i:2">Festas</a><a href="#espacos" style="--i:3">Espaços</a><a href="#reservar" style="--i:4">Como reservar</a><a href="#avaliacoes" style="--i:5">Avaliações</a><a href="#duvidas" style="--i:5">Dúvidas</a><a href="#onde" style="--i:6">Como chegar</a>
 </nav>
 
 <style>
@@ -128,7 +129,19 @@ img{display:block;max-width:100%}[hidden]{display:none!important}a{color:inherit
 .ln{display:block}
 .ln>span{display:inline-block;opacity:0;transform:translateY(.45em) scale(.96);filter:blur(10px);transition:opacity 1s var(--ease),transform 1.1s var(--ease),filter 1s var(--ease);transition-delay:var(--d)}
 body.ready .ln>span{opacity:1;transform:none;filter:none}
-.hero .lead{margin:28px 0 34px}
+.hero .lead{margin:28px 0 26px}
+.ht{max-width:560px;margin-bottom:4px}
+.htabs{display:inline-flex;gap:4px;padding:5px;border-radius:999px;background:var(--bk2);border:1px solid var(--ln);flex-wrap:wrap}
+.htabs button{all:unset;cursor:pointer;padding:10px 18px;border-radius:999px;font-weight:600;font-size:14.5px;color:var(--mut);transition:background .35s var(--ease),color .35s}
+.htabs button:hover{color:var(--ink)}
+.htabs button[aria-selected=true]{background:var(--c);color:#0f0f11}
+.htabs button:focus-visible{outline:2px solid var(--pk);outline-offset:2px}
+.hpanel{padding-top:18px;animation:hpin .5s var(--ease)}
+.hpanel p{margin:0 0 20px;color:var(--mut);font-size:16px;max-width:52ch}
+.hpanel p b{color:var(--ink);font-weight:600}
+@keyframes hpin{from{opacity:0;transform:translateY(10px)}}
+@media(max-width:600px){.htabs{display:flex;width:100%}.htabs button{flex:1;text-align:center;padding:10px 6px;font-size:13.5px}.hpanel p{font-size:15px}}
+
 .acts{display:flex;gap:14px;flex-wrap:wrap}
 .facts{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:36px;font-size:15px;color:var(--mut)}
 .facts b{color:var(--ink);font-weight:600}
@@ -159,10 +172,25 @@ body.ready .ln>span{opacity:1;transform:none;filter:none}
         <span class="ln"><span class="p" style="--d:.18s">começa</span></span>
         <span class="ln"><span class="o" style="--d:.31s">aqui!</span></span>
       </h1>
-      <p class="lead" data-r style="--d:.5s">O parque de trampolins de Nova Mutum. Camas elásticas conectadas, desafio ninja, piscina de espuma e muito mais, em um galpão climatizado, com som e luz neon, para crianças e adultos.</p>
-      <div class="acts" data-r style="--d:.65s">
-        <a class="btn wa" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Quero%20fazer%20uma%20festa%20no%20Canguru%20Park." target="_blank" rel="noopener">Quero fazer minha festa</a>
-        <a class="btn line" href="#atracoes">Conhecer as atrações</a>
+      <p class="lead" data-r style="--d:.5s">O parque de trampolins de Nova Mutum. Camas elásticas conectadas, desafio ninja, piscina de espuma e muito mais, em um ambiente climatizado, com som e luz neon, para crianças e adultos.</p>
+      <div class="ht" data-r style="--d:.65s">
+        <div class="htabs" role="tablist" aria-label="Como aproveitar o parque">
+          <button role="tab" id="ht-0" aria-selected="true" aria-controls="hp-0" style="--c:var(--gr)">Visita avulsa</button>
+          <button role="tab" id="ht-1" aria-selected="false" aria-controls="hp-1" tabindex="-1" style="--c:var(--pk)">Festas</button>
+          <button role="tab" id="ht-2" aria-selected="false" aria-controls="hp-2" tabindex="-1" style="--c:var(--or)">Excursões</button>
+        </div>
+        <div class="hpanel" role="tabpanel" id="hp-0" aria-labelledby="ht-0">
+          <p><b>Não precisa ter festa!</b> O parque abre para o público de terça a domingo, das 16h às 22h. É só vir com a meia antiderrapante e pular.</p>
+          <div class="acts"><a class="btn wa" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Quero%20saber%20os%20valores%20da%20visita%20avulsa%20no%20Canguru%20Park." target="_blank" rel="noopener">Consultar valores da visita</a><a class="btn line" href="#atracoes">Ver as atrações</a></div>
+        </div>
+        <div class="hpanel" role="tabpanel" id="hp-1" aria-labelledby="ht-1" hidden>
+          <p><b>Aniversário com o parque à disposição:</b> monitores, espaço de festa e pacotes de 10 a 50 jumpers, com o parque exclusivo a partir de 40.</p>
+          <div class="acts"><a class="btn wa" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Quero%20fazer%20uma%20festa%20no%20Canguru%20Park." target="_blank" rel="noopener">Quero fazer minha festa</a><a class="btn line" href="#festas">Ver os pacotes</a></div>
+        </div>
+        <div class="hpanel" role="tabpanel" id="hp-2" aria-labelledby="ht-2" hidden>
+          <p><b>Escolas, igrejas e grupos:</b> excursões de terça a quinta, das 16h às 22h, a partir de 20 jumpers.</p>
+          <div class="acts"><a class="btn wa" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Quero%20agendar%20uma%20excurs%C3%A3o%20no%20Canguru%20Park." target="_blank" rel="noopener">Agendar excursão</a><a class="btn line" href="#excursoes">Saiba mais</a></div>
+        </div>
       </div>
       
       <div class="facts" data-r style="--d:.8s"><span><b>Terça a domingo</b>, das 16h às 22h</span><span><b>Av. Brasil</b>, ao lado da Oxgym</span></div>
@@ -172,7 +200,7 @@ body.ready .ln>span{opacity:1;transform:none;filter:none}
       <div class="ph a clip" data-depth="10" style="--d:.2s"><div class="fl" style="height:100%"><img src="assets/hero-1100.webp" srcset="assets/hero-640.webp 640w, assets/hero-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Menino saltando sobre um rolo de espuma no Canguru Park" fetchpriority="high" decoding="async"></div></div>
       <div class="ph b clip" data-depth="22" style="--d:.4s"><div class="fl b2" style="height:100%"><img src="assets/ninja2-1100.webp" srcset="assets/ninja2-640.webp 640w, assets/ninja2-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Menina no desafio ninja"></div></div>
       <div class="ph c clip" data-depth="34" style="--d:.6s"><div class="fl c2" style="height:100%"><img src="assets/espuma-1100.webp" srcset="assets/espuma-640.webp 640w, assets/espuma-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Menina na piscina de espuma"></div></div>
-      <div class="badge" data-r style="--d:1s"><img src="assets/canguru.png" alt="">Galpão climatizado</div>
+      <div class="badge" data-r style="--d:1s"><img src="assets/canguru.png" alt="">Ambiente climatizado</div>
     </div>
   </div>
   <div class="scrollhint" aria-hidden="true"></div>
@@ -240,7 +268,8 @@ body.ready .ln>span{opacity:1;transform:none;filter:none}
 .ppic{aspect-ratio:4/5;position:relative}
 .ppic .ph{inset:0}
 .ppic .ph img{transition:transform 1.4s var(--ease)}.ppic:hover .ph img{transform:scale(1.05)}
-.pk3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;perspective:1000px}
+.pk3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;perspective:1000px}
+@media(max-width:1180px){.pk3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .pk{position:relative;border-radius:28px;padding:34px 30px 30px;background:linear-gradient(160deg,#1d1d23,#141418);border:1px solid var(--ln);transform-style:preserve-3d;transition:transform .5s var(--ease),border-color .4s;overflow:hidden}
 .pk::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:var(--c);filter:blur(80px);opacity:.25;right:-90px;top:-90px;transition:opacity .5s}
 .pk:hover{border-color:var(--c)}.pk:hover::before{opacity:.5}
@@ -271,9 +300,12 @@ body.ready .ln>span{opacity:1;transform:none;filter:none}
       <div class="ppic"><div class="ph clip"><img src="assets/monitores-1100.webp" srcset="assets/monitores-640.webp 640w, assets/monitores-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Monitor do Canguru Park acompanhando crianças na cama elástica" loading="lazy"></div></div>
     </div>
 
-    <p class="swipe">Deslize para ver os pacotes</p>
+    <p class="swipe">Deslize para ver todas as opções</p>
     <div class="pk3">
-      <article class="pk tilt" data-r style="--c:var(--or)"><h3>Pacote Laranja</h3><p class="wh">Terça a sexta · 16h às 22h</p>
+      <article class="pk tilt" data-r style="--c:var(--cy)" id="visita"><h3>Visita avulsa</h3><p class="wh">Terça a domingo · 16h às 22h</p>
+        <ul><li>Sem precisar fechar uma festa</li><li>Para crianças e adultos</li><li>Meia antiderrapante obrigatória</li></ul>
+        <a class="btn" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Quero%20saber%20os%20valores%20da%20visita%20avulsa%20no%20Canguru%20Park." target="_blank" rel="noopener">Consultar valores</a></article>
+      <article class="pk tilt" data-r style="--c:var(--or);--d:.08s"><h3>Pacote Laranja</h3><p class="wh">Terça a sexta · 16h às 22h</p>
         <ul><li>De 10 a 50 jumpers</li><li>1, 2 ou 3 horas de trampolins e espaço de festa</li><li>Com 40 ou 50 jumpers, o parque fica exclusivo para você</li></ul>
         <a class="btn" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20do%20Pacote%20Laranja." target="_blank" rel="noopener">Pedir orçamento</a></article>
       <article class="pk tilt" data-r style="--c:var(--pk);--d:.12s"><h3>Pacote Rosa</h3><p class="wh">Sábados, domingos e feriados · 16h às 22h</p>
@@ -386,6 +418,35 @@ body.ready .ln>span{opacity:1;transform:none;filter:none}
 
 
 <style>
+.rev{overflow:hidden}
+.rhead{display:flex;justify-content:space-between;align-items:end;gap:24px 48px;flex-wrap:wrap;margin-bottom:44px}
+.score{display:flex;align-items:center;gap:22px}
+.score b{font:400 clamp(72px,9vw,120px)/.9 Anton,sans-serif;color:var(--gr)}
+.stars{display:flex;gap:3px;color:#ffc93c;font-size:22px;letter-spacing:1px}
+.score small{display:block;color:var(--mut);font-size:15px;margin-top:6px}
+.rrow{display:flex;gap:16px;width:max-content;animation:mq 70s linear infinite}
+.rev:hover .rrow{animation-play-state:paused}
+.rc{flex:none;width:clamp(260px,26vw,340px);background:var(--bk2);border:1px solid var(--ln);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.rc .stars{font-size:16px}
+.rc p{margin:0;font-size:15.5px;line-height:1.55;flex:1}
+.rc .who{display:flex;align-items:center;gap:12px;font-weight:600;font-size:14.5px}
+.rc .av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:400 18px Anton,sans-serif;color:#0f0f11;background:var(--c)}
+.rc .who small{display:block;color:var(--mut);font-weight:400;font-size:12.5px}
+.rnote{margin-top:22px;font-size:13px;color:var(--mut)}
+@media(max-width:600px){.score b{font-size:76px}.rc{width:250px;padding:20px}.rc p{font-size:14.5px}}
+</style>
+<section class="rev band" id="avaliacoes">
+  <div class="wrap">
+    <div class="rhead">
+      <div><h2 data-r>Quem pula, <span class="p">recomenda</span></h2>
+        <div class="score" data-r style="--d:.1s;margin-top:22px"><b>4,9</b><div><div class="stars" aria-label="Nota 4,9 de 5">★★★★★</div><small>213 avaliações no Google</small></div></div></div>
+      <a class="btn line" data-r style="--d:.2s" href="https://share.google/VbRIEipUAAwDgniaq" target="_blank" rel="noopener">Ver todas no Google</a>
+    </div>
+  </div>
+  <div class="rrow" id="rrow"></div>
+  <div class="wrap"><p class="rnote">Trechos de avaliações reais publicadas no Google. Nota e total conferidos em dezembro de 2026.</p></div>
+</section>
+<style>
 .faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,80px);align-items:start}
 .qs{border-top:1px solid var(--ln)}
 .q{border-bottom:1px solid var(--ln)}
@@ -435,10 +496,10 @@ body.ready .ln>span{opacity:1;transform:none;filter:none}
       </dl>
     </div>
     <div class="mapc">
-      <div class="ph clip"><img src="assets/giro-1100.webp" srcset="assets/giro-640.webp 640w, assets/giro-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Vista do galpão do Canguru Park" loading="lazy"></div>
+      <div class="ph clip"><img src="assets/giro-1100.webp" srcset="assets/giro-640.webp 640w, assets/giro-1100.webp 1100w" sizes="(max-width:600px) 92vw, 50vw" alt="Vista do Canguru Park" loading="lazy"></div>
       <div class="pin" aria-hidden="true"><img src="assets/canguru.png" alt=""></div>
       <div class="ov"><div><strong>Canguru Park</strong><span style="color:var(--mut)">Av. Brasil · Nova Mutum/MT</span></div>
-        <a class="btn" style="background:var(--or);color:#0f0f11" href="https://www.google.com/maps/search/?api=1&query=Canguru+Park+Avenida+Brasil+Nova+Mutum+MT" target="_blank" rel="noopener">Abrir no mapa</a></div>
+        <a class="btn" style="background:var(--or);color:#0f0f11" href="https://share.google/VbRIEipUAAwDgniaq" target="_blank" rel="noopener">Abrir no mapa</a></div>
     </div>
   </div>
 </section>
@@ -466,7 +527,7 @@ body.ready .ln>span{opacity:1;transform:none;filter:none}
   <a class="btn wa" data-r style="--d:.2s" href="https://wa.me/5565999020891?text=Ol%C3%A1!%20Quero%20reservar%20no%20Canguru%20Park." target="_blank" rel="noopener">Chamar no WhatsApp</a>
 </section>
 <footer class="foot">
-  <img src="assets/logo.png" alt="Canguru Park" loading="lazy">
+  <img src="assets/logo.svg" alt="Canguru Park" width="57" height="40" loading="lazy">
   <span>Canguru Park Ltda · CNPJ 56.203.703/0001-71 · Nova Mutum/MT</span>
 </footer>
 <a class="float" href="https://wa.me/5565999020891" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
@@ -605,6 +666,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* atrações */
+const IS=i=>i.startsWith('svg:')?`src="assets/${i.slice(4)}.svg"`:`src="assets/${i}-640.webp" srcset="assets/${i}-640.webp 640w, assets/${i}-1100.webp 1100w" sizes="(max-width:860px) 80vw, 45vw"`;
 const C=['var(--gr)','var(--pk)','var(--or)','var(--cy)'];
 const A=[
  ['Free Jump','Camas elásticas conectadas que dão liberdade aos saltos, com muita diversão e risadas entre amigos e família.','bolas'],
@@ -613,14 +675,14 @@ const A=[
  ['SwingBall','Uma grande bola presa ao teto, feita para balançar. É preciso equilíbrio para não cair.','swing2'],
  ['Batalha de cotonete','Duelo de almofadões em cima da trave, com a piscina de espuma esperando quem perder o equilíbrio.','cotonete'],
  ['Basquete','Os trampolins dão aquele up no jogo e permitem até as famosas enterradas no aro.','basquete'],
- ['Percurso parkour','Subidas, rampas e trampolins: obstáculos que aumentam a adrenalina.','parkour'],
+ ['Percurso parkour','Subidas, rampas e trampolins: obstáculos que aumentam a adrenalina.','svg:ilu-parkour'],
  ['Giro radical','Cama elástica com barras que giram: pule na hora certa e não deixe que elas te alcancem.','giro'],
- ['Parede de escalada','Com o apoio dos monitores, a criançada conquista as agarras mais difíceis e mais altas.','arena'],
- ['Half pipe','Trampolins inclinados formam um half pipe para saltar de um lado para o outro.','g3']
+ ['Parede de escalada','Com o apoio dos monitores, a criançada conquista as agarras mais difíceis e mais altas.','svg:ilu-escalada'],
+ ['Half pipe','Trampolins inclinados formam um half pipe para saltar de um lado para o outro.','svg:ilu-halfpipe']
 ];
-$('#rows').innerHTML=A.map(([t,d,i],k)=>`<button class="row" data-i="${k}" style="--c:${C[k%4]}"><span class="ix">${String(k+1).padStart(2,'0')}</span><span class="nm">${t}</span><span class="ds">${d}</span><img class="mi" src="assets/${i}-640.webp" srcset="assets/${i}-640.webp 640w, assets/${i}-1100.webp 1100w" sizes="(max-width:860px) 80vw, 45vw" alt="${t} no Canguru Park" loading="lazy"></button>`).join('');
+$('#rows').innerHTML=A.map(([t,d,i],k)=>`<button class="row" data-i="${k}" style="--c:${C[k%4]}"><span class="ix">${String(k+1).padStart(2,'0')}</span><span class="nm">${t}</span><span class="ds">${d}</span><img class="mi" ${IS(i)} alt="${t} no Canguru Park" loading="lazy"></button>`).join('');
 const fr=$('#frame');
-fr.insertAdjacentHTML('afterbegin',A.map(([t,,i],k)=>`<img src="assets/${i}-640.webp" srcset="assets/${i}-640.webp 640w, assets/${i}-1100.webp 1100w" sizes="(max-width:860px) 80vw, 45vw" alt="" data-i="${k}" loading="lazy">`).join(''));
+fr.insertAdjacentHTML('afterbegin',A.map(([t,,i],k)=>`<img ${IS(i)} alt="" data-i="${k}" loading="lazy">`).join(''));
 const setA=k=>{$$('.row').forEach(r=>r.classList.toggle('on',+r.dataset.i===k));$$('#frame img').forEach(m=>m.classList.toggle('on',+m.dataset.i===k));fr.style.setProperty('--fc',C[k%4]);$('#flbl').textContent=A[k][0]};
 $$('.row').forEach(r=>{r.addEventListener('mouseenter',()=>setA(+r.dataset.i));r.addEventListener('focus',()=>setA(+r.dataset.i));r.addEventListener('click',()=>setA(+r.dataset.i))});
 setA(0);
@@ -628,6 +690,7 @@ setA(0);
 
 /* dúvidas */
 const Q=[
+ ['Preciso fazer uma festa para ir ao parque?','Não! O parque abre para visita avulsa de terça a domingo, das 16h às 22h. É só vir com a meia antiderrapante e aproveitar.'],
  ['Preciso usar meia antiderrapante?','Sim, o uso é obrigatório nos trampolins. Você pode trazer a sua de casa ou comprar a meia exclusiva do Canguru Park no próprio parque.'],
  ['Adultos também podem pular?','Podem, sim! O parque foi pensado para crianças e adultos se divertirem juntos.'],
  ['Posso levar decoração, bolo e salgados?','Pode. Decoração e buffet são contratados à parte, por sua conta. Já as bebidas devem ser adquiridas no próprio parque, combinadas com antecedência.'],
@@ -665,6 +728,30 @@ $$('.cta h2 span').forEach(sp=>sp.addEventListener('click',e=>cubes(e.clientX,e.
 let ht;const pb=$('#pbar'),pr=$('#proo'),pg=$('#prog');
 const prog=()=>{const h=document.documentElement.scrollHeight-innerHeight,p=h>0?scrollY/h:0;pb.style.width=p*100+'%';pr.style.left=`calc(${p*100}% ${p<.03?'+ 15px':p>.97?'- 15px':''})`;pr.style.opacity=p>.01&&p<.985?1:0;pg.classList.add('hop');clearTimeout(ht);ht=setTimeout(()=>pg.classList.remove('hop'),180)};
 addEventListener('scroll',prog,{passive:true});prog();
+
+
+/* abas do topo */
+const tabs=$$('.htabs button');
+const selT=(b,f)=>{tabs.forEach(t=>{const on=t===b;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;$('#'+t.getAttribute('aria-controls')).hidden=!on});if(f)b.focus()};
+tabs.forEach((b,i)=>{b.addEventListener('click',()=>selT(b));b.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();selT(tabs[(i+k+tabs.length)%tabs.length],1)}})});
+
+
+/* avaliações do Google (reais) */
+const RV=[
+ ['Naiara A.','O João ama o Canguru Park, a diversão é garantida! Monitoras atenciosas e ambiente limpo.'],
+ ['Eduardo H.','Climatizado e ótimo atendimento sem contar a diversão que é!!!'],
+ ['Karolayne M.','Lugar acolhedor e muito organizado. As crianças se divertem muito.'],
+ ['Cheila M.','Foi muito legal, os trabalhadores são super receptivos e legais, eles brincam com a gente.'],
+ ['Guilherme N.','Divertido pra caramba, lugar seguro e familiar.'],
+ ['Dany S.','Ambiente repleto de diversão, recomendo muito. Profissionais excelentes.'],
+ ['Eliane C.','Melhor lugar pra diversão das crianças e dos adultos.'],
+ ['Michele H.','Diversão garantida!! Lugar de muito acolhimento!!'],
+ ['Gabriel M.','Ótimo lugar para os filhos brincarem sem preocupações.'],
+ ['Joyce S.','Diversão garantida pra família toda!']
+];
+const RC=['var(--gr)','var(--pk)','var(--or)','var(--cy)'];
+const card=([n,t],k)=>`<article class="rc"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>“${t}”</p><div class="who"><span class="av" style="--c:${RC[k%4]}">${n[0]}</span><span>${n}<small>Avaliação no Google</small></span></div></article>`;
+$('#rrow').innerHTML=[...RV,...RV].map(card).join('');
 
 /* faixa corrida */
 const M=A.map(a=>a[0]);$('#mq').innerHTML=[...M,...M].map(t=>`<span>${t}</span>`).join('');
