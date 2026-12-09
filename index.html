@@ -677,7 +677,7 @@ const A=[
  ['Basquete','Os trampolins dão aquele up no jogo e permitem até as famosas enterradas no aro.','basquete'],
  ['Percurso parkour','Subidas, rampas e trampolins: obstáculos que aumentam a adrenalina.','svg:ilu-parkour'],
  ['Giro radical','Cama elástica com barras que giram: pule na hora certa e não deixe que elas te alcancem.','giro'],
- ['Parede de escalada','Com o apoio dos monitores, a criançada conquista as agarras mais difíceis e mais altas.','svg:ilu-escalada'],
+ ['Parede de escalada','Com o apoio dos monitores, a criançada conquista as agarras mais difíceis e mais altas.','escalada'],
  ['Half pipe','Trampolins inclinados formam um half pipe para saltar de um lado para o outro.','svg:ilu-halfpipe']
 ];
 $('#rows').innerHTML=A.map(([t,d,i],k)=>`<button class="row" data-i="${k}" style="--c:${C[k%4]}"><span class="ix">${String(k+1).padStart(2,'0')}</span><span class="nm">${t}</span><span class="ds">${d}</span><img class="mi" ${IS(i)} alt="${t} no Canguru Park" loading="lazy"></button>`).join('');
